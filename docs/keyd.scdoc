@@ -141,7 +141,7 @@ Note 3: *Mouse support is currently experimental*, and is mostly confined to
 traditional mice (e.g touchpads). Adding some mice to
 your ids section may break your pointer. *It may also be necessary
 to explicitly blacklist mice which are misidentified as keyboards
-(e.g if you find your moused misbehaving).*
+(e.g if you find your mouse misbehaving).*
 
 ## Layers
 
